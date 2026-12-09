@@ -39,8 +39,9 @@ The main objective is to analyze app ratings, categories, reviews, installs, pri
 - Data Cleaning and Visualization.
 - Extracting meaningful insights from datasets.
 
-## tema
+## team
 Poornima Mishra
+
 Mushkan Tripathi
 
 
