@@ -42,6 +42,6 @@ The main objective is to analyze app ratings, categories, reviews, installs, pri
 ## team
 Poornima Mishra
 
-Mushkan Tripathi
+Muskan Tripathi
 
 
